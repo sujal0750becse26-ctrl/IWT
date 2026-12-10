@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Portal</title>
+    <style>
+        body { margin: 0; font-family: Arial; }
+        header { background: #17365d; color: white; padding: 2vw; }
+        .container { display: flex; gap: 20px; padding: 2rem; }
+        article { flex: 3; background: #eeeeee; padding: 1rem; }
+        aside { flex: 1; background: #dddddd; padding: 1rem; }
+        h1 { font-size: 2rem; }
+        @media (max-width: 700px) {
+            .container { flex-direction: column; padding: 1rem; }
+            h1 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <header><h1>Daily Campus News</h1></header>
+    <div class="container">
+        <article>
+            <h2>College News</h2>
+            <p>Latest updates and announcements from the campus.</p>
+        </article>
+        <aside>
+            <h2>Quick Links</h2>
+            <p>Events | Notices | Results</p>
+        </aside>
+    </div>
+</body>
+</html>
