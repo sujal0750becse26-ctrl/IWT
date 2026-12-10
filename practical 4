@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Event</title>
+</head>
+<body>
+    <h1>Annual College Fest</h1>
+    <p>Join us for music, activities and fun.</p>
+    <img src="event.jpg" alt="College event" width="400">
+    <h2>Event Audio</h2>
+    <audio controls>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+    <h2>Event Video</h2>
+    <video width="400" controls>
+        <source src="event.mp4" type="video/mp4">
+    </video>
+</body>
+</html>
