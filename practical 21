@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>College Event</title>
+    <style>
+        body { font-family: Arial; margin: 0; }
+        .gallery { display: flex; flex-wrap: wrap; gap: 15px; padding: 15px; }
+        .gallery img { width: 100%; max-width: 300px; height: auto; }
+        @media (max-width: 600px) {
+            .gallery { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+    <h1>College Fest</h1>
+    <div class="gallery">
+        <img src="event1.jpg" alt="Stage at college fest" loading="lazy">
+        <img src="event2.jpg" alt="Students at college fest" loading="lazy">
+    </div>
+    <video controls width="320">
+        <source src="fest.mp4" type="video/mp4">
+    </video>
+</body>
+</html>
