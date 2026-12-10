@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Updated College Website</title>
+</head>
+<body>
+    <header>
+        <h1>College Website - Updated</h1>
+    </header>
+    <main>
+        <p>Latest college updates are available here.</p>
+        <a href="https://www.chitkara.edu.in/">Official Website</a>
+    </main>
+</body>
+</html>
