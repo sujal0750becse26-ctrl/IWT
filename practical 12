@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Card</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { font-family: Arial; background: #eeeeee; }
+        .card {
+            width: 280px;
+            height: 230px;
+            margin: 30px auto;
+            padding: 20px;
+            border: 2px solid #555555;
+            background: white;
+            text-align: center;
+        }
+        button { padding: 8px 16px; background: navy; color: white; border: 0; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Wireless Headphones</h2>
+        <p>Comfortable headphones for daily use.</p>
+        <h3>Rs. 1499</h3>
+        <button>Buy Now</button>
+    </div>
+</body>
+</html>
