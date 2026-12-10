@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pseudo Classes</title>
+    <style>
+        a:hover { color: red; }
+        li:first-child { font-weight: bold; }
+        h1::before { content: "★ "; color: orange; }
+        h1::after { content: " ★"; color: orange; }
+        p::first-letter { font-size: 28px; color: blue; }
+    </style>
+</head>
+<body>
+    <h1>Campus Activities</h1>
+    <p>Students can take part in different activities.</p>
+    <ul>
+        <li>Sports</li>
+        <li>Music</li>
+        <li>Technical Events</li>
+    </ul>
+    <a href="https://www.chitkara.edu.in/">Visit University</a>
+</body>
+</html>
