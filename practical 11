@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors</title>
+    <style>
+        p { color: black; }
+        .details { color: green; }
+        #student { color: blue; }
+        input[type="text"] { border: 2px solid gray; }
+        div p.details { font-size: 18px; }
+    </style>
+</head>
+<body>
+    <h1 id="student">Student Profile</h1>
+    <div>
+        <p class="details">Name: Ayaan Bhargava</p>
+        <p>Course: CSE</p>
+    </div>
+    <input type="text" value="Student ID">
+</body>
+</html>
