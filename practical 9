@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessible Student Page</title>
+</head>
+<body>
+    <a href="#main">Skip to main content</a>
+    <header>
+        <h1>Student Information</h1>
+        <nav aria-label="Main navigation">
+            <a href="#main">Home</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <main id="main">
+        <h2>Student Portal</h2>
+        <img src="campus.jpg" alt="Main building of the college" width="250">
+        <form>
+            <label for="student-name">Student name:</label>
+            <input id="student-name" name="student-name" type="text" required>
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+    <footer id="contact">
+        <p>Contact the college office for help.</p>
+    </footer>
+</body>
+</html>
