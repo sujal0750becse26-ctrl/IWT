@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSE Courses</title>
+</head>
+<body>
+    <h1>CSE Course Information</h1>
+    <nav>
+        <a href="#subjects">Subjects</a> |
+        <a href="#schedule">Schedule</a>
+    </nav>
+    <h2 id="subjects">Subjects</h2>
+    <ol>
+        <li>Programming
+            <ul>
+                <li>C Programming</li>
+                <li>Web Technologies</li>
+            </ul>
+        </li>
+        <li>Mathematics</li>
+        <li>Computer Fundamentals</li>
+    </ol>
+    <h2 id="schedule">Weekly Schedule</h2>
+    <table border="1">
+        <tr><th>Day</th><th>Subject</th></tr>
+        <tr><td>Monday</td><td>Web Technologies</td></tr>
+        <tr><td>Tuesday</td><td>C Programming</td></tr>
+        <tr><td>Wednesday</td><td>Mathematics</td></tr>
+    </table>
+    <p><a href="https://www.chitkara.edu.in/">University Website</a></p>
+</body>
+</html>
