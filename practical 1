@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile</title>
+</head>
+<body>
+    <!-- Personal profile page -->
+    <h1>My Profile</h1>
+    <h2>Sujal Chnadel </h2>
+    <p>Hello! I am a CSE student. I am learning HTML and web development.</p>
+    <p><b>My interests:</b> coding, technology and gaming.</p>
+    <p><i>I like learning new things.</i></p>
+    <p><u>Welcome to my webpage.</u></p>
+    <a href="https://www.chitkara.edu.in/">Chitkara University</a>
+</body>
+</html>
