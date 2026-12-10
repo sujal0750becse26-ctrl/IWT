@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Types</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        h2 { color: darkgreen; }
+        .info { font-size: 18px; }
+    </style>
+</head>
+<body>
+    <h1 style="color: blue;">My Webpage</h1>
+    <h2>CSS Demonstration</h2>
+    <p class="info">This paragraph uses internal and external styling.</p>
+</body>
+</html>
+
+body {
+    background-color: #eeeeee;
+    font-family: Arial, sans-serif;
+}
+
+p {
+    color: #333333;
+    margin: 20px;
+}
